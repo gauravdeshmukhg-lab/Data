@@ -1,0 +1,6 @@
+{
+  "name": "CallBack",
+  "description": "Missed call reminder and callback manager with custom snooze intervals, priority levels, notifications, and AI callback tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
